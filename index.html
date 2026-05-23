@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Marketflow – Accra's Trusted Online Store</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #FFFFFF;
+      color: #1A1A2E;
+      max-width: 480px;
+      margin: 0 auto;
+    }
+
+    /* ── NAV ── */
+    nav {
+      background: #1A3C6E;
+      padding: 16px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    nav .logo {
+      color: #FFFFFF;
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+    nav .logo span { color: #4FC3F7; }
+
+    /* ── HERO ── */
+    .hero {
+      background: #F7F9FC;
+      padding: 48px 24px 36px;
+      text-align: center;
+      border-bottom: 1px solid #E8EEF5;
+    }
+    .hero .badge {
+      display: inline-block;
+      background: #E8F0FB;
+      color: #1A3C6E;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: 20px;
+      margin-bottom: 20px;
+    }
+    .hero h1 {
+      font-size: 34px;
+      font-weight: 800;
+      color: #1A3C6E;
+      line-height: 1.15;
+      margin-bottom: 14px;
+      letter-spacing: -0.5px;
+    }
+    .hero h1 span { color: #FF6B35; }
+    .hero .sub {
+      font-size: 16px;
+      color: #3D5A80;
+      margin-bottom: 10px;
+      line-height: 1.5;
+    }
+    .hero .small {
+      font-size: 13px;
+      color: #7A8FA6;
+      margin-bottom: 32px;
+    }
+    .hero .small::before { content: "🚚  "; }
+
+    .whatsapp-btn {
+      display: block;
+      background: #25D366;
+      color: #FFFFFF;
+      text-decoration: none;
+      border-radius: 14px;
+      padding: 18px 20px;
+      margin: 0 auto;
+      text-align: center;
+      box-shadow: 0 6px 20px rgba(37, 211, 102, 0.35);
+      transition: transform 0.15s;
+    }
+    .whatsapp-btn:active { transform: scale(0.97); }
+    .whatsapp-btn .btn-label {
+      font-size: 17px;
+      font-weight: 700;
+      letter-spacing: 0.2px;
+    }
+    .whatsapp-btn .btn-label::before {
+      content: "💬  ";
+    }
+    .whatsapp-btn .btn-number {
+      font-size: 14px;
+      opacity: 0.9;
+      margin-top: 4px;
+      font-weight: 500;
+    }
+
+    /* ── BENEFITS ── */
+    .benefits {
+      padding: 36px 16px 28px;
+      background: #FFFFFF;
+    }
+    .benefits h2 {
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: #7A8FA6;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .benefit-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+    .benefit-card {
+      background: #F7F9FC;
+      border-radius: 12px;
+      padding: 16px 10px;
+      text-align: center;
+      border: 1px solid #E8EEF5;
+    }
+    .benefit-card .icon {
+      font-size: 26px;
+      margin-bottom: 8px;
+    }
+    .benefit-card p {
+      font-size: 11.5px;
+      color: #3D5A80;
+      line-height: 1.4;
+      font-weight: 500;
+    }
+
+    /* ── PROMO PLACEHOLDER ── */
+    .promo {
+      margin: 4px 16px 28px;
+      border: 2px dashed #C8D8EC;
+      border-radius: 16px;
+      height: 200px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: #F7F9FC;
+      gap: 8px;
+    }
+    .promo .promo-icon { font-size: 36px; opacity: 0.4; }
+    .promo p {
+      font-size: 13px;
+      color: #A0B4C8;
+      text-align: center;
+      line-height: 1.5;
+    }
+    .promo p strong {
+      display: block;
+      font-weight: 600;
+      color: #7A8FA6;
+      font-size: 14px;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: #1A3C6E;
+      padding: 28px 24px;
+      text-align: center;
+    }
+    footer .footer-name {
+      color: #FFFFFF;
+      font-size: 15px;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+    footer .footer-wa {
+      color: #4FC3F7;
+      font-size: 14px;
+      font-weight: 500;
+    }
+    footer .footer-wa::before { content: "💬  "; }
+    footer .footer-copy {
+      color: rgba(255,255,255,0.4);
+      font-size: 11px;
+      margin-top: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="logo">Market<span>flow</span></div>
+    <span style="color:#4FC3F7; font-size:22px;">≡</span>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="badge">Limited Offer</div>
+    <h1><span>10% OFF</span><br>ON PRODUCTS</h1>
+    <p class="sub">Affordable prices,<br>genuine products</p>
+    <p class="small">Free delivery within Accra</p>
+
+    <a class="whatsapp-btn" href="https://wa.me/233547785266">
+      <div class="btn-label">Order now on WhatsApp</div>
+      <div class="btn-number">054 778 5266</div>
+    </a>
+  </section>
+
+  <!-- BENEFITS -->
+  <section class="benefits">
+    <h2>Why shop with us</h2>
+    <div class="benefit-grid">
+      <div class="benefit-card">
+        <div class="icon">🏷️</div>
+        <p>Affordable prices, genuine products</p>
+      </div>
+      <div class="benefit-card">
+        <div class="icon">🚚</div>
+        <p>Free delivery within Accra</p>
+      </div>
+      <div class="benefit-card">
+        <div class="icon">💬</div>
+        <p>Fast WhatsApp ordering</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROMO BANNER PLACEHOLDER -->
+  <div class="promo">
+    <div class="promo-icon">📦</div>
+    <p>
+      <strong>Promo Banner / Product Collage</strong>
+      Phones · Accessories · Fashion
+    </p>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p class="footer-name">Marketflow – Your trusted online store in Accra</p>
+    <p class="footer-wa">054 778 5266</p>
+    <p class="footer-copy">© 2025 Marketflow, Accra, Ghana</p>
+  </footer>
+
+</body>
+</html>
